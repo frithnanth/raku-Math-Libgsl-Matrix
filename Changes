@@ -1,6 +1,8 @@
 Revision history for Math-Libgsl-Matrix
 
 {{$NEXT}}
+    - Change Makefile.in (thanks @zjmarlow) to allow installation on Apple Mac
+    - Clean GitHub workflow
 
 0.6.1  2024-02-05T11:39:09Z
     - Drop the obsolete .absolute call :-)
