@@ -76,12 +76,12 @@
   "resources": [
     "libraries/gslhelper"
   ],
-  "source-url": "git://github.com/frithnanth/raku-Math-Libgsl-Matrix.git",
+  "source-url": "https://github.com/frithnanth/raku-Math-Libgsl-Matrix.git",
   "tags": [
     "math",
     "nativecall"
   ],
   "test-depends": [
   ],
-  "version": "0.6.1"
+  "version": "0.6.2"
 }

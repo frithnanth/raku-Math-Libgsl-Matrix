@@ -1,6 +1,8 @@
 Revision history for Math-Libgsl-Matrix
 
 {{$NEXT}}
+
+0.6.2  2026-12-08T09:10:22Z
     - Change Makefile.in (thanks @zjmarlow) to allow installation on Apple Mac
     - Clean GitHub workflow
 
