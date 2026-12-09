@@ -7,7 +7,7 @@ debug :
 	%MAKE% "DBG=-Wall -g"  all
 
 %gslhelper% : $(SRC)/matrix%O%
-	%LD% LDSHARED% %LDFLAGS% -o %gslhelper% $(SRC)/matrix%O% -lgsl
+	%LD% %LDSHARED% %LDFLAGS% -o %gslhelper% $(SRC)/matrix%O% -lgsl
 
 %%O%: %.c
 	%CC% -I $(SRC) -c %CCSHARED% $(shell gsl-config --cflags) %CCFLAGS% $(DBG) -o $@ $<
