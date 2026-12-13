@@ -3,19 +3,12 @@ use v6;
 unit module Math::Libgsl::Raw::Matrix:ver<0.6.2>:auth<zef:FRITH>;
 
 use NativeCall;
+use Math::Libgsl::Constants;
 
 constant GSLHELPER = %?RESOURCES<libraries/gslhelper>;
 
 sub LIB {
-  run('/sbin/ldconfig', '-p', :chomp, :out)
-    .out
-    .slurp(:close)
-    .split("\n")
-    .grep(/^ \s+ libgsl\.so\. \d+ /)
-    .sort
-    .head
-    .comb(/\S+/)
-    .head;
+	$DYLIB-LOC;
 }
 
 class gsl_block is repr('CStruct') is export {
