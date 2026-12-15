@@ -16,8 +16,8 @@
   "builder": "Distribution::Builder::MakeFromJSON",
   "depends": [
     "Distribution::Builder::MakeFromJSON",
-    "Math::Libgsl::Complex",
-    "Math::Libgsl::Constants"
+    "Math::Libgsl::Complex:ver<0.0.6+>",
+    "Math::Libgsl::Constants:ver<0.0.14+>"
   ],
   "description": "An interface to libgsl, the Gnu Scientific Library - Vectors and Matrices.",
   "license": "Artistic-2.0",
@@ -83,5 +83,5 @@
   ],
   "test-depends": [
   ],
-  "version": "0.6.3"
+  "version": "0.6.4"
 }
