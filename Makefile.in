@@ -1,5 +1,9 @@
 SRC=src
 
+ifeq ($(shell uname -s), Darwin)
+	MAC := 1
+endif
+
 all : %gslhelper%
 
 # 'all', with compilation warnings
@@ -7,7 +11,11 @@ debug :
 	%MAKE% "DBG=-Wall -g"  all
 
 %gslhelper% : $(SRC)/matrix%O%
+ifdef MAC
+	%LD% %LDSHARED% %LDFLAGS% -o %gslhelper% $(SRC)/matrix%O% $(shell gsl-config --libs) -lgsl
+else
 	%LD% %LDSHARED% %LDFLAGS% -o %gslhelper% $(SRC)/matrix%O% -lgsl
+endif
 
 %%O%: %.c
 	%CC% -I $(SRC) -c %CCSHARED% $(shell gsl-config --cflags) %CCFLAGS% $(DBG) -o $@ $<
